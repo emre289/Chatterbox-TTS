@@ -1,0 +1,52 @@
+# 🎙️ Chatterbox TTS - Türkçe Ses Klonlama Rehberi
+
+Açık kaynaklı **Chatterbox TTS** modeli ile Türkçe ses klonlama ve seslendirme yapmanızı sağlayan hazır kurulum dosyası.
+
+> **Chatterbox**, [Resemble AI](https://github.com/resemble-ai/chatterbox) tarafından geliştirilen açık kaynaklı, son teknoloji bir metinden sese (TTS) modelidir. 23+ dil desteği sunar ve ses klonlama yapabilir.
+
+## 🚀 Ne İşe Yarar?
+
+- Herhangi bir metni **Türkçe sesli okuma**ya dönüştürür
+- **Ses klonlama** — kendi sesinizle veya istediğiniz bir sesle seslendirme yapar
+- Kurulum sorunları önceden çözülmüş, **tek seferde çalışır**
+- Lokal bilgisayarınızda veya Google Colab üzerinde kullanabilirsiniz
+
+## 📋 Gereksinimler
+
+- Python 3.11+
+- NVIDIA GPU (önerilir) veya CPU
+- ~10 saniyelik referans ses dosyası (klonlama için, WAV veya MP3)
+
+> 💡 **GPU'nuz yoksa** Google Colab'ın ücretsiz T4 GPU'sunu kullanabilirsiniz.
+
+## 🛠️ Nasıl Kullanılır?
+
+1. **Hücre 1**'i çalıştırarak kurulumu yapın
+2. Referans ses dosyanızı hazırlayın
+3. **Hücre 2**'deki metni ve ses dosyası yolunu düzenleyip çalıştırın
+4. Üretilen sesi dinleyin ve indirin
+
+## 📝 Hücreler
+
+| Hücre | İçerik |
+|-------|--------|
+| **Hücre 1** | Tüm bağımlılıkların kurulumu |
+| **Hücre 2** | Model yükleme + Türkçe ses klonlama ile üretim |
+
+## 🌍 Desteklenen Diller
+
+Türkçe (tr), İngilizce (en), Almanca (de), Fransızca (fr), İspanyolca (es), Arapça (ar), Japonca (ja), Korece (ko), Çince (zh) ve [daha fazlası](https://github.com/resemble-ai/chatterbox#supported-languages).
+
+## ⚠️ Notlar
+
+- İlk çalıştırmada model dosyaları indirilir, birkaç dakika sürebilir
+- Referans ses dosyası ne kadar temiz olursa klonlama o kadar başarılı olur
+- Arka plan gürültüsü olmayan, net bir ses kaydı kullanmanız önerilir
+
+## 🙏 Teşekkürler
+
+- [Resemble AI](https://github.com/resemble-ai/chatterbox) — Chatterbox TTS modeli için
+
+## 📄 Lisans
+
+Bu rehber MIT lisansı ile sunulmaktadır. Chatterbox TTS modeli [Resemble AI'ın lisansına](https://github.com/resemble-ai/chatterbox/blob/master/LICENSE) tabidir.

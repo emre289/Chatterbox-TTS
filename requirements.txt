@@ -1,0 +1,17 @@
+﻿chatterbox-tts
+torch
+torchaudio
+encodec
+conformer
+s3tokenizer
+perth
+soundfile
+safetensors
+transformers==4.46.3
+huggingface_hub
+tokenizers
+pykakasi
+pyloudnorm
+resemble-perth
+spacy-pkuseg
+ipython
